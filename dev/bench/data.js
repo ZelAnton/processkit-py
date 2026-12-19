@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797100146460,
+  "lastUpdate": 1797672762457,
   "repoUrl": "https://github.com/ZelAnton/processkit-py",
   "entries": {
     "processkit benchmarks": [
@@ -11938,6 +11938,133 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0012419747509021903",
             "extra": "mean: 69.29576466666845 msec\nrounds: 15"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Anton Zhelezniakou",
+            "username": "ZelAnton",
+            "email": "github@zelanton.net"
+          },
+          "committer": {
+            "name": "Anton Zhelezniakou",
+            "username": "ZelAnton",
+            "email": "github@zelanton.net"
+          },
+          "id": "3755e7bba2512222114651d2f38d23472b621b8b",
+          "message": "CI: Run hardening weekly and limit diagnostic artifact retention",
+          "timestamp": "2026-11-01T14:09:29Z",
+          "url": "https://github.com/ZelAnton/processkit-py/commit/3755e7bba2512222114651d2f38d23472b621b8b"
+        },
+        "date": 1797672761835,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_aoutput_as_completed.py::test_aoutput_as_completed_throughput",
+            "value": 14.659247567721332,
+            "unit": "iter/sec",
+            "range": "stddev: 0.009168220031369606",
+            "extra": "mean: 68.21632525000342 msec\nrounds: 16"
+          },
+          {
+            "name": "benchmarks/test_lifecycle_events.py::test_lifecycle_events_throughput",
+            "value": 26.711762485076616,
+            "unit": "iter/sec",
+            "range": "stddev: 0.002415486289089218",
+            "extra": "mean: 37.43669106666705 msec\nrounds: 30"
+          },
+          {
+            "name": "benchmarks/test_output_all.py::test_output_all_concurrency[1]",
+            "value": 96.5491472744847,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0002502363771894627",
+            "extra": "mean: 10.357419285714112 msec\nrounds: 91"
+          },
+          {
+            "name": "benchmarks/test_output_all.py::test_output_all_concurrency[10]",
+            "value": 25.46405221923416,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0009524338027535459",
+            "extra": "mean: 39.27104733333269 msec\nrounds: 27"
+          },
+          {
+            "name": "benchmarks/test_output_all.py::test_output_all_concurrency[50]",
+            "value": 5.13617337440857,
+            "unit": "iter/sec",
+            "range": "stddev: 0.002515408695776361",
+            "extra": "mean: 194.69747749999775 msec\nrounds: 6"
+          },
+          {
+            "name": "benchmarks/test_output_all.py::test_aoutput_all_concurrency[1]",
+            "value": 94.37885877453337,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0003031420462950032",
+            "extra": "mean: 10.5955932608695 msec\nrounds: 92"
+          },
+          {
+            "name": "benchmarks/test_output_all.py::test_aoutput_all_concurrency[10]",
+            "value": 25.278610883552794,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0011606233704527257",
+            "extra": "mean: 39.55913576923 msec\nrounds: 26"
+          },
+          {
+            "name": "benchmarks/test_output_all.py::test_aoutput_all_concurrency[50]",
+            "value": 5.0949324237968305,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0018619799536660124",
+            "extra": "mean: 196.2734570000014 msec\nrounds: 6"
+          },
+          {
+            "name": "benchmarks/test_process_group.py::test_process_group_start_exit",
+            "value": 96.01655544416248,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00031632902761481155",
+            "extra": "mean: 10.414870595743675 msec\nrounds: 94"
+          },
+          {
+            "name": "benchmarks/test_pty.py::test_pty_output_relay",
+            "value": 60.738201736519834,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000734974858190792",
+            "extra": "mean: 16.464102844828442 msec\nrounds: 58"
+          },
+          {
+            "name": "benchmarks/test_spawn_capture.py::test_spawn_capture_processkit",
+            "value": 96.86142265188079,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000331415747307836",
+            "extra": "mean: 10.324027591397169 msec\nrounds: 93"
+          },
+          {
+            "name": "benchmarks/test_spawn_capture.py::test_spawn_capture_subprocess",
+            "value": 98.78363357008968,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00030205000202454134",
+            "extra": "mean: 10.123134408600922 msec\nrounds: 93"
+          },
+          {
+            "name": "benchmarks/test_spawn_capture.py::test_spawn_capture_asyncio_subprocess",
+            "value": 97.46646090262117,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00018317042194123764",
+            "extra": "mean: 10.259939580643037 msec\nrounds: 93"
+          },
+          {
+            "name": "benchmarks/test_streaming_throughput.py::test_stdout_lines_throughput",
+            "value": 3.5925766511057686,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0099461082517394",
+            "extra": "mean: 278.35175060000665 msec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/test_supervisor.py::test_live_supervisor_session_restarts",
+            "value": 11.107889730523258,
+            "unit": "iter/sec",
+            "range": "stddev: 0.004542039975099566",
+            "extra": "mean: 90.02610075000206 msec\nrounds: 12"
           }
         ]
       }
